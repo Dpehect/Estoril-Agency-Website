@@ -56,6 +56,10 @@ const Hero = () => {
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/10 rounded-full blur-[120px] animate-pulse"></div>
             </div>
 
+            <div className="absolute top-8 left-6 md:left-10 z-10 text-xs md:text-sm tracking-[0.35em] font-sans text-secondary/70 uppercase">
+                ESTORIL AGENCY
+            </div>
+
             <div className="relative z-10 text-center mix-blend-difference">
                 <h1 ref={titleRef} className="text-[12vw] leading-[0.85] font-display font-bold text-secondary tracking-tighter uppercase">
                     <div className="overflow-hidden"><span className="inline-block">Designing</span></div>

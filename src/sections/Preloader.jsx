@@ -14,7 +14,7 @@ const Preloader = () => {
         const texts = ["VISION", "CREATIVITY", "EXPERIENCE"];
 
         // Text cycle animation
-        texts.forEach((text, i) => {
+        texts.forEach((text) => {
             tl.to(textRef.current, {
                 duration: 0.3,
                 opacity: 1,
